@@ -10,7 +10,7 @@ genai.configure(api_key=GEMINI_API_KEY)
 model = genai.GenerativeModel("gemini-2.5-flash")
 
 
-# ✅ WITH RUBRIC (existing)
+# WITH RUBRIC (existing)
 def evaluate_answer(question, answer, rubric):
     prompt = build_prompt(question, answer, rubric)
 
@@ -24,7 +24,7 @@ def evaluate_answer(question, answer, rubric):
     return response.text
 
 
-# ✅ WITHOUT RUBRIC (new - for comparison)
+# WITHOUT RUBRIC (new - for comparison)
 def evaluate_answer_no_rubric(question, answer):
     prompt = build_prompt_no_rubric(question, answer)
 
